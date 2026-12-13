@@ -3,6 +3,8 @@ import HomeView from '../views/HomeView.vue'
 import SignupView from '../views/SignupView.vue'
 import LoginView from '../views/LoginView.vue'
 import AboutView from '../views/AboutView.vue'
+import AddPost from '../views/AddPost.vue'
+import APost from '../views/APost.vue'
 import auth from "../../auth.js";
 
 const routes = [
@@ -33,6 +35,21 @@ const routes = [
   path: '/about',
   name: 'about',
   component: AboutView
+  },
+      {
+  path: '/addpost',
+  name: 'addpost',
+  component: AddPost
+  },
+  {
+  path: "/api/apost/:id",
+  name: "APost",
+  component: APost,
+  },
+  { //will route to AllPosts view if none of the previous routes apply
+  path: "/:catchAll(.*)",
+  name: "HomeView",
+  component: HomeView,
   }
 ]
 

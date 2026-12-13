@@ -1,49 +1,25 @@
 <template>
-  <div class="post-card">
-    <div class="post-header">
-      <h3 class="post-title">{{ post.title }}</h3>
-      <span class="date">{{ post.date }}</span>
+  <router-link :to="'/api/apost/' + post.id" class="post-link">
+    <div class="post-card">
+      <div class="post-header">
+        <h3 class="post-title">{{ post.title }}</h3>
+        <span class="date">{{ formattedDate }}</span>
+      </div>
+      <p class="post-content">{{ post.body }}</p>
     </div>
-    
-    <!-- We changed post.image to post.imageUrl -->
-    <img 
-      v-if="post.imageUrl" 
-      :src="post.imageUrl" 
-      alt="Post image" 
-      class="post-image" 
-    />
-    
-    <p class="post-content">{{ post.content }}</p>
-    
-    <div class="post-footer">
-      <button @click="handleLike" class="like-btn">
-        👍 Like
-      </button>
-      <span class="like-count">{{ post.likes }} likes</span>
-    </div>
-  </div>
+  </router-link>
 </template>
 
 <script setup>
 import { computed } from 'vue'
-import { useStore } from 'vuex'
 
 const props = defineProps({
-  postId: {
-    type: [String, Number],
-    required: true
-  }
+  post: { type: Object, required: true }
 })
 
-const store = useStore()
-
-const post = computed(() => {
-  return store.state.posts.find(p => p.id === props.postId)
-})
-
-const handleLike = () => {
-  store.dispatch('likePost', props.postId)
-}
+const formattedDate = computed(() =>
+  new Date(props.post.created_at).toLocaleDateString()
+)
 </script>
 
 <style scoped>
