@@ -11,7 +11,10 @@
     </div>
    
   </div>
-  <button @click="Logout" class="center">Logout</button>
+  <div class="buttons">
+    <button @click="Logout">Logout</button>
+    <button @click="AddPost">Add post</button>
+  </div>
 </template>
 
 <script>
@@ -33,7 +36,7 @@ export default {
         .catch((err) => console.log(err.message));
     },
     Logout() {
-  fetch("http://localhost:3000/auth/logout", {
+      fetch("http://localhost:3000/auth/logout", {
         credentials: "include",
       })
         .then(() => {
@@ -41,6 +44,9 @@ export default {
         })
         .catch((e) => console.log(e));
     },
+    AddPost() {
+      this.$router.push("/addpost");
+    }
   },
   mounted() {
     this.fetchPosts();
@@ -61,6 +67,12 @@ button {
   color: var(--palette-6);
   font-weight: bold;
   transition: background-color 0.2s ease;
+}
+
+.buttons {
+  display: flex;
+  gap: 12px;
+  justify-content: center; 
 }
 
 
