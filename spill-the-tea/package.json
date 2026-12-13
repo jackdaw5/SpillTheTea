@@ -17,5 +17,8 @@
     "@vue/cli-plugin-router": "~5.0.0",
     "@vue/cli-plugin-vuex": "~5.0.0",
     "@vue/cli-service": "~5.0.0"
+  },
+  "allowScripts": {
+    "core-js@3.51.0": true
   }
 }
