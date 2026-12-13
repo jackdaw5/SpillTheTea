@@ -4,7 +4,6 @@
     <nav>
       <ul>
         <li><router-link class="nav-link" to="/">Home</router-link></li>
-        <li><router-link class="nav-link" to="/addpost">Add post</router-link></li>
         <li><router-link class="nav-link" to="/login">Login</router-link></li>
         <li><router-link class="nav-link" to="/signup">Signup</router-link></li>
         <li><router-link class="nav-link" to="/about">About</router-link></li>
