@@ -4,7 +4,7 @@
       <form @submit.prevent ="validateForm">
       <h2>Sign Up</h2>
       <label for="email">E-mail</label>
-      <input type="email" required v-model="email" placeholder="name@adress.com">
+      <input type="email" required v-model="email" placeholder="name@address.com">
       <label for="password">Password</label>
       <input type="password" required v-model="password" placeholder="mysecurepassword">
       <ul v-if="errors.length">
