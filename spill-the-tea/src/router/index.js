@@ -39,7 +39,15 @@ const routes = [
       {
   path: '/addpost',
   name: 'addpost',
-  component: AddPost
+  component: AddPost,
+    beforeEnter: async(to, from, next) => {
+      let authResult = await auth.authenticated();
+        if (!authResult) {
+              next('/login')
+          } else {
+              next();
+          }
+      }
   },
   {
   path: "/api/apost/:id",
