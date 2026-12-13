@@ -2,7 +2,7 @@
   <div class="home">
     <h2>Posts</h2>
   <div class="buttons">
-    <button @click="Logout">Logout</button>
+    <button @click="Logout" class="logoutBtn">Logout</button>
   </div>
     
     <div class="posts-container">
@@ -85,6 +85,11 @@ button {
   color: var(--palette-6);
   font-weight: bold;
   transition: background-color 0.2s ease;
+}
+
+.logoutBtn {
+  margin-top: 20px;
+  margin-bottom: 20px;
 }
 
 .buttons {

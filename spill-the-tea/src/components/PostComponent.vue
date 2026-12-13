@@ -30,6 +30,7 @@ const formattedDate = computed(() =>
   border: 2px solid var(--palette-5);
   border-radius: 8px;
   padding: 15px;
+  margin-top: 10px;
 }
 
 .post-header {
