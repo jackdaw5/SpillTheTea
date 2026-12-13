@@ -43,7 +43,6 @@ app.get('/auth/authenticate', async(req, res) => {
                 }
             })
         } else { 
-            console.log('author is not authinticated');
             res.send({ "authenticated": authenticated }); 
         }
     } catch (err) {
