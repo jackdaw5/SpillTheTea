@@ -113,6 +113,9 @@ border: 0;
 padding: 10px 20px;
 margin-top:  20px;
 border-radius: 20px;
+color: #3b2d2a;
+background-color: #b8b1b0;
+font-weight: bold;
 }
 h2, .submit{
     text-align: center;
