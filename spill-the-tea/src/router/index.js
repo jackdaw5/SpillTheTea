@@ -62,10 +62,9 @@ const routes = [
           }
       }
   },
-  { //will route to AllPosts view if none of the previous routes apply
-  path: "/:catchAll(.*)",
-  name: "HomeView",
-  component: HomeView,
+  {
+    path: "/:catchAll(.*)",
+    redirect: "/",
   }
 ]
 
