@@ -14,6 +14,7 @@
   <div class="buttons">
     <button @click="Logout">Logout</button>
     <button @click="AddPost">Add post</button>
+    <button @click="DeleteAll">Delete all</button>
   </div>
 </template>
 
@@ -46,6 +47,20 @@ export default {
     },
     AddPost() {
       this.$router.push("/addpost");
+    },
+    DeleteAll() {
+      if (!confirm("Delete ALL posts? This cannot be undone.")) return;
+
+        fetch("http://localhost:3000/api/posts", {
+    method: "DELETE",
+    credentials: "include",
+    })
+    .then((response) => {
+      if (!response.ok) throw new Error("Delete failed");
+      this.posts = [];
+    })
+    .catch((e) => console.log(e));
+    this.$router.push("/");
     }
   },
   mounted() {

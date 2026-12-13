@@ -51,71 +51,55 @@ export default {
 </script>
 
 <style scoped>
-form {
+.form {
+  width: 100%;
   max-width: 420px;
+  box-sizing: border-box;
   margin: 30px auto;
   text-align: left;
   padding: 40px;
   background-color: #4e3f39;
-  border-color: black;
   border-radius: 10px;
 }
 
 label {
-  display: inline-block;
-  margin: 25px 0 15px;
-  font-size: 0.8em;
-  text-transform: uppercase;
-  letter-spacing: 1px;
-  font-weight: bold;
+    display: inline-block;
+    margin: 25px 0 15px;
+    font-size: 0.8em;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: bold;
 }
 
-input {
-  display: block;
-  padding: 10px 6px;
-  width: 100%;
-  box-sizing: border-box;
-  border: none;
-  border-bottom: 1px solid white;
+input{
+display: block;
+padding: 10px 6px;
+width: 100%;
+box-sizing: border-box;
+border: none;
+border-bottom: 1px solid white;
+}
+input[type="checkbox"]{
+    display: inline-block;
+    width: 16px;
+    margin:  0 10px 0 0;
+    position: relative;
+    top: 2px;
+}
+button{
+border: 0;
+padding: 10px 20px;
+margin-top:  20px;
+border-radius: 20px;
+color: #3b2d2a;
+background-color: #b8b1b0;
+font-weight: bold;
+}
+h2, .submit{
+    text-align: center;
 }
 
-button {
-  border: 0;
-  padding: 10px 20px;
-  margin-top: 20px;
-  border-radius: 20px;
-  background-color: var(--palette-2);
-  color: var(--palette-6);
-  font-weight: bold;
-  transition: background-color 0.2s ease;
-}
-
-button:hover {
-  background-color: var(--palette-1);
-}
-
-h2 {
-  text-align: center;
-}
-
-.submit {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 12px;
-}
-
-.or-text {
-  margin-top: 20px;
-  font-size: 0.9em;
-  font-weight: bold;
-  color: var(--palette-2);
-}
-
-.error {
-  color: red;
-  margin-top: 15px;
-  text-align: center;
-  font-size: 0.7em;
+ul {
+  list-style-type: none;
 }
 </style>
