@@ -1,6 +1,10 @@
 <template>
   <div class="home">
     <h2>Posts</h2>
+  <div class="buttons">
+    <button @click="Logout">Logout</button>
+  </div>
+    
     <div class="posts-container">
       <!-- This loops through the posts and creates a PostComponent for each one -->
       <PostComponent 
@@ -12,7 +16,6 @@
    
   </div>
   <div class="buttons">
-    <button @click="Logout">Logout</button>
     <button @click="AddPost">Add post</button>
     <button @click="DeleteAll">Delete all</button>
   </div>
