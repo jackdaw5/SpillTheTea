@@ -53,6 +53,14 @@ const routes = [
   path: "/api/apost/:id",
   name: "APost",
   component: APost,
+      beforeEnter: async(to, from, next) => {
+      let authResult = await auth.authenticated();
+        if (!authResult) {
+              next('/login')
+          } else {
+              next();
+          }
+      }
   },
   { //will route to AllPosts view if none of the previous routes apply
   path: "/:catchAll(.*)",
