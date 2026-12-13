@@ -32,8 +32,8 @@ const routes = [
   component: LoginView
   },
     {
-  path: '/about',
-  name: 'about',
+  path: '/contacts',
+  name: 'contacts',
   component: AboutView
   },
       {
