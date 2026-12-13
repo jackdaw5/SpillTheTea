@@ -30,60 +30,64 @@ export default {
 
 <style scoped>
 
-  .about-wrapper {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    min-height: 80vh;
-    width: 100%;
-    padding: 20px;
-    background-color: transparent; 
-  }
+.about-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 80vh;
+  width: 100%;
+  padding: 20px;
+  background-color: transparent;
+}
 
-  .about-card {
-    max-width: 600px;
-    width: 100%;
-    background-color: #4e3f39 !important; /* Forces the brown background */
-    color: white !important; /* Forces text to be white */
-    padding: 40px;
-    border-radius: 10px;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
-    text-align: left;
-  }
 
-  .about-title {
-    text-align: center;
-    margin-bottom: 25px;
-    text-transform: uppercase;
-    letter-spacing: 1px;
-    color: white !important;
-  }
+.about-card {
+  max-width: 420px;
+  width: 100%;
+  background-color: #4e3f39;
+  color: white;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  text-align: left;
+}
 
-  .intro {
-    font-size: 1.1em;
-    line-height: 1.6;
-    margin-bottom: 30px;
-    text-align: center;
-    color: white !important;
-  }
+h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: white;
+}
 
-  .section-title {
-    border-bottom: 1px solid #7a6a63;
-    padding-bottom: 5px;
-    margin-top: 20px;
-    margin-bottom: 15px;
-    color: #e0e0e0 !important;
-  }
+.intro {
+  font-size: 1em;
+  line-height: 1.6;
+  margin-bottom: 30px;
+  text-align: center;
+  color: white;
+}
 
-  .contact-info p, 
-  .socials p {
-    margin: 10px 0;
-    font-size: 1em;
-    line-height: 1.5;
-    color: white !important;
-  }
+h3 {
+  border-bottom: 1px solid #7a6a63;
+  padding-bottom: 5px;
+  margin-top: 25px;
+  margin-bottom: 15px;
+  color: #e0e0e0;
+  text-transform: uppercase;
+  font-size: 0.8em;
+  letter-spacing: 1px;
+}
 
-  strong {
-    color: #ffcc00 !important; /* Yellow highlight for labels */
-  }
+.contact-info p, 
+.socials p {
+  margin: 10px 0;
+  font-size: 0.95em;
+  line-height: 1.5;
+  color: white;
+}
+
+strong {
+  color: #ffcc00; /* Matches the yellow highlight for readability */
+}
 </style>
