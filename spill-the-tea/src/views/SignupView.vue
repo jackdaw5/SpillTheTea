@@ -58,14 +58,17 @@ export default {
           credentials: 'include',
           body: JSON.stringify(data),
       })
-      .then((response) => response.json())
-      .then((data) => {
-      console.log(data);
-      this.$router.push("/");
+      .then(async (response) => {
+        const resData = await response.json();
+        if (!response.ok) {
+          this.errors = [resData.error || "Signup failed"];
+          return;
+        }
+        this.$router.push("/");
       })
       .catch((e) => {
         console.log(e);
-        console.log("error");
+        this.errors = ["Could not connect to the server"];
       });
     },
   }
